@@ -1,0 +1,154 @@
+@import './base.css';
+
+#app {
+  min-width: 60%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  margin-top: 5%;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  border-radius: 5px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 0 2rem;
+  }
+}
+.editPostBox {
+  resize: none; /* Disable resize handles */
+  min-height: 50px; /* Set a minimum height */
+  width: 100%; /* Set width as needed */
+  border: 1px solid #ccc; /* Optional border style */
+  padding: 8px; /* Optional padding */
+  font-size: 14px; /* Optional font size */
+  white-space: pre-wrap; /* Wrap text to new lines */
+  height: 100px;
+  font: 1em sans-serif;
+}
+button:hover {
+  border-radius: 5px;
+  border: none;
+  
+  background-color: #333;
+  color: #fff;
+  transition: 0.3s ease;
+}
+button{
+  min-width: 50px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 6px;
+  margin: 3px;
+  border: none;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #333;
+  transition: 0.3s ease;
+}
+div{
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 5px;
+  color: #333;
+}
+.menu {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 5px;
+  color: #333;
+  height: fit-content;
+}
+.navbar a {
+  padding: 5px;
+}
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+}
+
+.search{
+  display: inline-block;
+  list-style: none;
+  padding: 5px;
+  position: fixed;
+}
+
+/* Basic form container */
+.styled-form {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Form label */
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Form input styles */
+input[type="text"],
+input[type="password"] {
+  width: calc(100% - 12px); /* Adjust width for input fields */
+  padding: 8px;
+  
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 2px solid #333;
+}
+
+/* Error message style */
+.error-message {
+  color: red;
+  margin: 0;
+  padding: 10px;
+}
+
+button[type="submit"] {
+  width: 50%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #555;
+  border-radius: 10px;
+}
